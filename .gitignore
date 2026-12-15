@@ -1,0 +1,23 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuraciones locales
+.vscode/
+.env
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Datos sísmicos originales
+datos/
+
+# Resultados generados por los notebooks
+resultados/
