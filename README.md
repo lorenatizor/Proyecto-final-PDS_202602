@@ -88,6 +88,41 @@ Proyecto_SHM_DSP/
 
 **Importante:** no descomprima `PEER.zip` para ejecutar el Notebook 01. El código lee directamente los archivos `.AT2` contenidos en el ZIP. La versión actual trabaja con `base_por_instantes.csv`; no necesita `base.npz` ni `shm_dataset_5dof.npz` de versiones anteriores. Los archivos NPZ generados corresponden únicamente a la normalización de las CNN.
 
+
+
+## Descarga de datos y resultados experimentales
+
+Debido al tamaño de los archivos, los registros sísmicos
+y la base de datos por instantes se encuentran disponibles
+en GitHub Releases:
+
+[Descargar archivos del proyecto — v.1.0](https://github.com/lorenatizor/Proyecto-final-PDS_202602/releases/tag/v.1.0)
+
+| Archivo | Tamaño | Ubicación dentro del proyecto |
+|---|---:|---|
+| PEER.zip | 27,8 MB | datos/PEER.zip |
+| base_por_instantes.csv | 170 MB | resultados/completo/base_por_instantes.csv |
+
+### Instrucciones
+
+1. Descargar el repositorio.
+2. Descargar los dos archivos desde Releases.
+3. Guardar PEER.zip dentro de la carpeta datos/.
+4. Guardar base_por_instantes.csv dentro de resultados/completo/.
+5. Instalar las dependencias de requirements.txt.
+6. Ejecutar los notebooks en el orden 01, 02, 03 y 04.
+
+No descomprimir PEER.zip, dado que el Notebook 01
+lee directamente su contenido.
+
+La base CSV corresponde a 800 simulaciones,
+1.600.000 instantes, 11 columnas y 16 estados estructurales.
+
+Los registros PEER están sujetos a las condiciones
+de uso y redistribución de su fuente original.
+
+
+
 ## 4. Instalación y ejecución
 
 El archivo `requirements.txt` documenta el entorno de referencia: Python 3.11.6, Windows y CPU. Incluye NumPy, SciPy, pandas, Matplotlib, scikit-learn, PyWavelets, PyTorch, joblib y herramientas de Jupyter. Se recomienda instalar las versiones exactas declaradas antes de ejecutar el proyecto. Los notebooks 02 y 03 seleccionan CUDA si PyTorch detecta una GPU compatible; el Notebook 04 evalúa siempre en CPU con un hilo de PyTorch.
