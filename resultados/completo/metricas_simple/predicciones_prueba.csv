@@ -1,0 +1,385 @@
+﻿RSN,Terremoto,Inicio,Clase,cnn1d_a,cnn1d_b,cnn2d_stft,wavelet_rf
+RSN15,Kern County | 7/21/1952,0,0,0,0,0,0
+RSN15,Kern County | 7/21/1952,500,0,0,0,0,7
+RSN15,Kern County | 7/21/1952,1000,0,0,0,0,0
+RSN15,Kern County | 7/21/1952,0,1,1,1,1,7
+RSN15,Kern County | 7/21/1952,500,1,1,1,1,0
+RSN15,Kern County | 7/21/1952,1000,1,1,1,1,2
+RSN15,Kern County | 7/21/1952,0,2,2,2,2,2
+RSN15,Kern County | 7/21/1952,500,2,2,2,2,2
+RSN15,Kern County | 7/21/1952,1000,2,2,2,2,2
+RSN15,Kern County | 7/21/1952,0,3,3,3,3,3
+RSN15,Kern County | 7/21/1952,500,3,3,3,3,3
+RSN15,Kern County | 7/21/1952,1000,3,3,3,3,3
+RSN15,Kern County | 7/21/1952,0,4,4,4,4,7
+RSN15,Kern County | 7/21/1952,500,4,4,4,4,0
+RSN15,Kern County | 7/21/1952,1000,4,4,4,4,5
+RSN15,Kern County | 7/21/1952,0,5,5,5,5,5
+RSN15,Kern County | 7/21/1952,500,5,4,5,5,5
+RSN15,Kern County | 7/21/1952,1000,5,4,5,5,5
+RSN15,Kern County | 7/21/1952,0,6,6,6,6,6
+RSN15,Kern County | 7/21/1952,500,6,6,6,6,6
+RSN15,Kern County | 7/21/1952,1000,6,6,6,6,6
+RSN15,Kern County | 7/21/1952,0,7,7,7,7,7
+RSN15,Kern County | 7/21/1952,500,7,7,7,7,7
+RSN15,Kern County | 7/21/1952,1000,7,7,7,7,8
+RSN15,Kern County | 7/21/1952,0,8,8,8,8,8
+RSN15,Kern County | 7/21/1952,500,8,8,8,8,8
+RSN15,Kern County | 7/21/1952,1000,8,8,8,8,8
+RSN15,Kern County | 7/21/1952,0,9,9,9,9,9
+RSN15,Kern County | 7/21/1952,500,9,9,9,9,9
+RSN15,Kern County | 7/21/1952,1000,9,9,9,9,9
+RSN15,Kern County | 7/21/1952,0,10,10,10,10,10
+RSN15,Kern County | 7/21/1952,500,10,10,10,10,10
+RSN15,Kern County | 7/21/1952,1000,10,10,10,10,10
+RSN15,Kern County | 7/21/1952,0,11,11,11,11,11
+RSN15,Kern County | 7/21/1952,500,11,11,11,11,11
+RSN15,Kern County | 7/21/1952,1000,11,11,11,11,11
+RSN15,Kern County | 7/21/1952,0,12,12,12,12,12
+RSN15,Kern County | 7/21/1952,500,12,12,12,12,12
+RSN15,Kern County | 7/21/1952,1000,12,12,12,12,12
+RSN15,Kern County | 7/21/1952,0,13,13,13,13,13
+RSN15,Kern County | 7/21/1952,500,13,13,13,13,13
+RSN15,Kern County | 7/21/1952,1000,13,13,13,13,14
+RSN15,Kern County | 7/21/1952,0,14,14,14,14,14
+RSN15,Kern County | 7/21/1952,500,14,14,14,14,13
+RSN15,Kern County | 7/21/1952,1000,14,14,14,14,14
+RSN15,Kern County | 7/21/1952,0,15,15,15,15,15
+RSN15,Kern County | 7/21/1952,500,15,15,15,15,15
+RSN15,Kern County | 7/21/1952,1000,15,15,15,15,15
+RSN8,Northern Calif-01 | 10/3/1941,0,0,0,0,0,10
+RSN8,Northern Calif-01 | 10/3/1941,500,0,0,0,0,7
+RSN8,Northern Calif-01 | 10/3/1941,1000,0,1,0,0,0
+RSN8,Northern Calif-01 | 10/3/1941,0,1,1,1,1,7
+RSN8,Northern Calif-01 | 10/3/1941,500,1,1,1,1,7
+RSN8,Northern Calif-01 | 10/3/1941,1000,1,1,1,1,1
+RSN8,Northern Calif-01 | 10/3/1941,0,2,2,2,3,2
+RSN8,Northern Calif-01 | 10/3/1941,500,2,2,2,2,2
+RSN8,Northern Calif-01 | 10/3/1941,1000,2,2,2,2,2
+RSN8,Northern Calif-01 | 10/3/1941,0,3,3,3,3,3
+RSN8,Northern Calif-01 | 10/3/1941,500,3,3,3,3,3
+RSN8,Northern Calif-01 | 10/3/1941,1000,3,3,3,3,3
+RSN8,Northern Calif-01 | 10/3/1941,0,4,4,4,4,0
+RSN8,Northern Calif-01 | 10/3/1941,500,4,4,4,4,0
+RSN8,Northern Calif-01 | 10/3/1941,1000,4,4,4,4,4
+RSN8,Northern Calif-01 | 10/3/1941,0,5,5,5,5,5
+RSN8,Northern Calif-01 | 10/3/1941,500,5,5,5,5,5
+RSN8,Northern Calif-01 | 10/3/1941,1000,5,5,5,5,5
+RSN8,Northern Calif-01 | 10/3/1941,0,6,6,6,6,6
+RSN8,Northern Calif-01 | 10/3/1941,500,6,6,6,6,5
+RSN8,Northern Calif-01 | 10/3/1941,1000,6,6,6,6,6
+RSN8,Northern Calif-01 | 10/3/1941,0,7,7,7,7,7
+RSN8,Northern Calif-01 | 10/3/1941,500,7,7,7,7,7
+RSN8,Northern Calif-01 | 10/3/1941,1000,7,7,7,7,7
+RSN8,Northern Calif-01 | 10/3/1941,0,8,8,8,8,8
+RSN8,Northern Calif-01 | 10/3/1941,500,8,8,8,8,8
+RSN8,Northern Calif-01 | 10/3/1941,1000,8,8,8,8,8
+RSN8,Northern Calif-01 | 10/3/1941,0,9,9,9,9,9
+RSN8,Northern Calif-01 | 10/3/1941,500,9,9,9,9,9
+RSN8,Northern Calif-01 | 10/3/1941,1000,9,9,9,9,9
+RSN8,Northern Calif-01 | 10/3/1941,0,10,10,10,11,10
+RSN8,Northern Calif-01 | 10/3/1941,500,10,10,10,10,10
+RSN8,Northern Calif-01 | 10/3/1941,1000,10,10,10,10,13
+RSN8,Northern Calif-01 | 10/3/1941,0,11,11,11,11,11
+RSN8,Northern Calif-01 | 10/3/1941,500,11,11,11,11,12
+RSN8,Northern Calif-01 | 10/3/1941,1000,11,11,11,11,11
+RSN8,Northern Calif-01 | 10/3/1941,0,12,12,12,12,12
+RSN8,Northern Calif-01 | 10/3/1941,500,12,12,12,12,12
+RSN8,Northern Calif-01 | 10/3/1941,1000,12,12,12,12,12
+RSN8,Northern Calif-01 | 10/3/1941,0,13,13,13,13,13
+RSN8,Northern Calif-01 | 10/3/1941,500,13,13,13,13,10
+RSN8,Northern Calif-01 | 10/3/1941,1000,13,13,13,13,10
+RSN8,Northern Calif-01 | 10/3/1941,0,14,14,14,14,14
+RSN8,Northern Calif-01 | 10/3/1941,500,14,14,14,14,14
+RSN8,Northern Calif-01 | 10/3/1941,1000,14,14,14,14,14
+RSN8,Northern Calif-01 | 10/3/1941,0,15,15,15,15,15
+RSN8,Northern Calif-01 | 10/3/1941,500,15,15,15,15,15
+RSN8,Northern Calif-01 | 10/3/1941,1000,15,15,15,15,15
+RSN26,Hollister-01 | 4/9/1961,0,0,13,0,0,0
+RSN26,Hollister-01 | 4/9/1961,500,0,13,0,0,13
+RSN26,Hollister-01 | 4/9/1961,1000,0,13,0,0,0
+RSN26,Hollister-01 | 4/9/1961,0,1,1,1,2,1
+RSN26,Hollister-01 | 4/9/1961,500,1,1,1,1,1
+RSN26,Hollister-01 | 4/9/1961,1000,1,1,1,1,1
+RSN26,Hollister-01 | 4/9/1961,0,2,2,2,2,2
+RSN26,Hollister-01 | 4/9/1961,500,2,3,2,2,3
+RSN26,Hollister-01 | 4/9/1961,1000,2,3,2,2,3
+RSN26,Hollister-01 | 4/9/1961,0,3,3,3,3,3
+RSN26,Hollister-01 | 4/9/1961,500,3,3,3,3,3
+RSN26,Hollister-01 | 4/9/1961,1000,3,3,3,3,3
+RSN26,Hollister-01 | 4/9/1961,0,4,4,4,4,1
+RSN26,Hollister-01 | 4/9/1961,500,4,4,4,4,1
+RSN26,Hollister-01 | 4/9/1961,1000,4,4,4,4,1
+RSN26,Hollister-01 | 4/9/1961,0,5,5,5,5,2
+RSN26,Hollister-01 | 4/9/1961,500,5,5,5,5,2
+RSN26,Hollister-01 | 4/9/1961,1000,5,5,5,5,2
+RSN26,Hollister-01 | 4/9/1961,0,6,6,6,6,6
+RSN26,Hollister-01 | 4/9/1961,500,6,6,6,6,6
+RSN26,Hollister-01 | 4/9/1961,1000,6,6,6,6,3
+RSN26,Hollister-01 | 4/9/1961,0,7,7,7,7,1
+RSN26,Hollister-01 | 4/9/1961,500,7,7,7,7,1
+RSN26,Hollister-01 | 4/9/1961,1000,7,7,7,7,1
+RSN26,Hollister-01 | 4/9/1961,0,8,8,8,8,8
+RSN26,Hollister-01 | 4/9/1961,500,8,8,8,8,1
+RSN26,Hollister-01 | 4/9/1961,1000,8,8,8,8,2
+RSN26,Hollister-01 | 4/9/1961,0,9,9,9,9,9
+RSN26,Hollister-01 | 4/9/1961,500,9,9,9,9,9
+RSN26,Hollister-01 | 4/9/1961,1000,9,9,9,9,9
+RSN26,Hollister-01 | 4/9/1961,0,10,10,10,10,10
+RSN26,Hollister-01 | 4/9/1961,500,10,10,10,10,14
+RSN26,Hollister-01 | 4/9/1961,1000,10,10,10,10,10
+RSN26,Hollister-01 | 4/9/1961,0,11,11,11,11,1
+RSN26,Hollister-01 | 4/9/1961,500,11,11,11,11,1
+RSN26,Hollister-01 | 4/9/1961,1000,11,11,11,11,7
+RSN26,Hollister-01 | 4/9/1961,0,12,12,12,12,12
+RSN26,Hollister-01 | 4/9/1961,500,12,12,12,12,12
+RSN26,Hollister-01 | 4/9/1961,1000,12,12,12,12,12
+RSN26,Hollister-01 | 4/9/1961,0,13,13,13,13,13
+RSN26,Hollister-01 | 4/9/1961,500,13,13,13,13,13
+RSN26,Hollister-01 | 4/9/1961,1000,13,13,13,13,14
+RSN26,Hollister-01 | 4/9/1961,0,14,14,14,14,14
+RSN26,Hollister-01 | 4/9/1961,500,14,14,14,14,14
+RSN26,Hollister-01 | 4/9/1961,1000,14,14,14,14,14
+RSN26,Hollister-01 | 4/9/1961,0,15,15,15,15,14
+RSN26,Hollister-01 | 4/9/1961,500,15,15,15,15,1
+RSN26,Hollister-01 | 4/9/1961,1000,15,15,15,15,15
+RSN5,Northwest Calif-01 | 9/12/1938,0,0,0,0,0,0
+RSN5,Northwest Calif-01 | 9/12/1938,500,0,0,0,0,7
+RSN5,Northwest Calif-01 | 9/12/1938,1000,0,13,0,0,10
+RSN5,Northwest Calif-01 | 9/12/1938,0,1,1,1,1,7
+RSN5,Northwest Calif-01 | 9/12/1938,500,1,1,1,1,1
+RSN5,Northwest Calif-01 | 9/12/1938,1000,1,1,1,1,1
+RSN5,Northwest Calif-01 | 9/12/1938,0,2,2,2,2,7
+RSN5,Northwest Calif-01 | 9/12/1938,500,2,2,2,2,2
+RSN5,Northwest Calif-01 | 9/12/1938,1000,2,2,2,2,2
+RSN5,Northwest Calif-01 | 9/12/1938,0,3,3,3,3,3
+RSN5,Northwest Calif-01 | 9/12/1938,500,3,3,3,3,3
+RSN5,Northwest Calif-01 | 9/12/1938,1000,3,3,3,3,3
+RSN5,Northwest Calif-01 | 9/12/1938,0,4,4,4,4,4
+RSN5,Northwest Calif-01 | 9/12/1938,500,4,4,4,4,8
+RSN5,Northwest Calif-01 | 9/12/1938,1000,4,4,4,4,1
+RSN5,Northwest Calif-01 | 9/12/1938,0,5,5,5,5,5
+RSN5,Northwest Calif-01 | 9/12/1938,500,5,5,5,5,5
+RSN5,Northwest Calif-01 | 9/12/1938,1000,5,5,5,5,2
+RSN5,Northwest Calif-01 | 9/12/1938,0,6,6,6,6,6
+RSN5,Northwest Calif-01 | 9/12/1938,500,6,6,6,6,6
+RSN5,Northwest Calif-01 | 9/12/1938,1000,6,6,6,6,6
+RSN5,Northwest Calif-01 | 9/12/1938,0,7,7,7,7,7
+RSN5,Northwest Calif-01 | 9/12/1938,500,7,7,7,7,7
+RSN5,Northwest Calif-01 | 9/12/1938,1000,7,7,7,7,4
+RSN5,Northwest Calif-01 | 9/12/1938,0,8,8,8,8,8
+RSN5,Northwest Calif-01 | 9/12/1938,500,8,8,8,8,8
+RSN5,Northwest Calif-01 | 9/12/1938,1000,8,8,8,8,8
+RSN5,Northwest Calif-01 | 9/12/1938,0,9,9,9,9,9
+RSN5,Northwest Calif-01 | 9/12/1938,500,9,9,9,9,9
+RSN5,Northwest Calif-01 | 9/12/1938,1000,9,9,9,9,9
+RSN5,Northwest Calif-01 | 9/12/1938,0,10,10,10,10,11
+RSN5,Northwest Calif-01 | 9/12/1938,500,10,10,10,10,10
+RSN5,Northwest Calif-01 | 9/12/1938,1000,10,10,10,10,10
+RSN5,Northwest Calif-01 | 9/12/1938,0,11,11,11,11,11
+RSN5,Northwest Calif-01 | 9/12/1938,500,11,11,11,11,11
+RSN5,Northwest Calif-01 | 9/12/1938,1000,11,11,11,11,4
+RSN5,Northwest Calif-01 | 9/12/1938,0,12,12,12,12,12
+RSN5,Northwest Calif-01 | 9/12/1938,500,12,12,12,12,12
+RSN5,Northwest Calif-01 | 9/12/1938,1000,12,12,12,12,12
+RSN5,Northwest Calif-01 | 9/12/1938,0,13,13,13,13,10
+RSN5,Northwest Calif-01 | 9/12/1938,500,13,13,13,13,10
+RSN5,Northwest Calif-01 | 9/12/1938,1000,13,13,13,13,7
+RSN5,Northwest Calif-01 | 9/12/1938,0,14,14,14,14,10
+RSN5,Northwest Calif-01 | 9/12/1938,500,14,14,14,14,14
+RSN5,Northwest Calif-01 | 9/12/1938,1000,14,14,14,14,14
+RSN5,Northwest Calif-01 | 9/12/1938,0,15,15,15,15,15
+RSN5,Northwest Calif-01 | 9/12/1938,500,15,15,15,15,15
+RSN5,Northwest Calif-01 | 9/12/1938,1000,15,15,15,15,15
+RSN9,Borrego | 10/21/1942,0,0,13,0,0,13
+RSN9,Borrego | 10/21/1942,500,0,13,0,0,10
+RSN9,Borrego | 10/21/1942,1000,0,13,0,0,0
+RSN9,Borrego | 10/21/1942,0,1,1,1,1,7
+RSN9,Borrego | 10/21/1942,500,1,1,1,1,7
+RSN9,Borrego | 10/21/1942,1000,1,1,1,1,7
+RSN9,Borrego | 10/21/1942,0,2,1,1,2,4
+RSN9,Borrego | 10/21/1942,500,2,2,2,2,2
+RSN9,Borrego | 10/21/1942,1000,2,2,2,2,2
+RSN9,Borrego | 10/21/1942,0,3,3,3,3,3
+RSN9,Borrego | 10/21/1942,500,3,3,3,3,3
+RSN9,Borrego | 10/21/1942,1000,3,3,3,3,2
+RSN9,Borrego | 10/21/1942,0,4,4,4,4,4
+RSN9,Borrego | 10/21/1942,500,4,4,4,4,4
+RSN9,Borrego | 10/21/1942,1000,4,4,4,4,0
+RSN9,Borrego | 10/21/1942,0,5,5,5,5,5
+RSN9,Borrego | 10/21/1942,500,5,5,5,5,5
+RSN9,Borrego | 10/21/1942,1000,5,5,5,5,5
+RSN9,Borrego | 10/21/1942,0,6,6,6,6,6
+RSN9,Borrego | 10/21/1942,500,6,6,6,6,6
+RSN9,Borrego | 10/21/1942,1000,6,6,6,6,6
+RSN9,Borrego | 10/21/1942,0,7,7,7,7,7
+RSN9,Borrego | 10/21/1942,500,7,7,7,7,7
+RSN9,Borrego | 10/21/1942,1000,7,7,7,7,7
+RSN9,Borrego | 10/21/1942,0,8,8,8,8,8
+RSN9,Borrego | 10/21/1942,500,8,8,8,8,8
+RSN9,Borrego | 10/21/1942,1000,8,8,8,8,8
+RSN9,Borrego | 10/21/1942,0,9,9,9,9,9
+RSN9,Borrego | 10/21/1942,500,9,9,9,9,9
+RSN9,Borrego | 10/21/1942,1000,9,9,9,9,9
+RSN9,Borrego | 10/21/1942,0,10,10,10,10,10
+RSN9,Borrego | 10/21/1942,500,10,10,10,10,10
+RSN9,Borrego | 10/21/1942,1000,10,10,10,10,10
+RSN9,Borrego | 10/21/1942,0,11,11,11,11,11
+RSN9,Borrego | 10/21/1942,500,11,11,11,11,11
+RSN9,Borrego | 10/21/1942,1000,11,11,11,11,11
+RSN9,Borrego | 10/21/1942,0,12,12,12,12,12
+RSN9,Borrego | 10/21/1942,500,12,12,12,12,12
+RSN9,Borrego | 10/21/1942,1000,12,12,12,12,12
+RSN9,Borrego | 10/21/1942,0,13,13,13,13,0
+RSN9,Borrego | 10/21/1942,500,13,13,13,13,10
+RSN9,Borrego | 10/21/1942,1000,13,13,13,13,10
+RSN9,Borrego | 10/21/1942,0,14,14,14,14,14
+RSN9,Borrego | 10/21/1942,500,14,14,14,14,13
+RSN9,Borrego | 10/21/1942,1000,14,14,14,14,13
+RSN9,Borrego | 10/21/1942,0,15,15,15,15,15
+RSN9,Borrego | 10/21/1942,500,15,15,15,15,15
+RSN9,Borrego | 10/21/1942,1000,15,15,15,15,15
+RSN14,Kern County | 7/21/1952,0,0,13,0,0,14
+RSN14,Kern County | 7/21/1952,500,0,13,0,0,13
+RSN14,Kern County | 7/21/1952,1000,0,13,0,0,13
+RSN14,Kern County | 7/21/1952,0,1,1,1,1,1
+RSN14,Kern County | 7/21/1952,500,1,1,1,1,1
+RSN14,Kern County | 7/21/1952,1000,1,1,1,1,1
+RSN14,Kern County | 7/21/1952,0,2,2,1,2,2
+RSN14,Kern County | 7/21/1952,500,2,2,1,2,2
+RSN14,Kern County | 7/21/1952,1000,2,2,2,2,2
+RSN14,Kern County | 7/21/1952,0,3,3,3,3,3
+RSN14,Kern County | 7/21/1952,500,3,3,3,3,3
+RSN14,Kern County | 7/21/1952,1000,3,3,3,3,3
+RSN14,Kern County | 7/21/1952,0,4,4,4,4,1
+RSN14,Kern County | 7/21/1952,500,4,4,4,4,1
+RSN14,Kern County | 7/21/1952,1000,4,4,4,4,1
+RSN14,Kern County | 7/21/1952,0,5,5,5,5,2
+RSN14,Kern County | 7/21/1952,500,5,5,5,5,2
+RSN14,Kern County | 7/21/1952,1000,5,5,5,5,2
+RSN14,Kern County | 7/21/1952,0,6,6,6,6,6
+RSN14,Kern County | 7/21/1952,500,6,6,6,6,6
+RSN14,Kern County | 7/21/1952,1000,6,6,6,6,6
+RSN14,Kern County | 7/21/1952,0,7,7,7,7,1
+RSN14,Kern County | 7/21/1952,500,7,1,7,7,1
+RSN14,Kern County | 7/21/1952,1000,7,7,7,7,7
+RSN14,Kern County | 7/21/1952,0,8,8,8,8,8
+RSN14,Kern County | 7/21/1952,500,8,8,8,8,8
+RSN14,Kern County | 7/21/1952,1000,8,8,8,8,2
+RSN14,Kern County | 7/21/1952,0,9,9,9,9,9
+RSN14,Kern County | 7/21/1952,500,9,9,9,9,9
+RSN14,Kern County | 7/21/1952,1000,9,9,9,9,9
+RSN14,Kern County | 7/21/1952,0,10,10,10,10,1
+RSN14,Kern County | 7/21/1952,500,10,10,10,10,0
+RSN14,Kern County | 7/21/1952,1000,10,10,10,10,13
+RSN14,Kern County | 7/21/1952,0,11,11,11,11,1
+RSN14,Kern County | 7/21/1952,500,11,11,11,11,1
+RSN14,Kern County | 7/21/1952,1000,11,11,11,11,13
+RSN14,Kern County | 7/21/1952,0,12,12,12,12,12
+RSN14,Kern County | 7/21/1952,500,12,12,12,12,12
+RSN14,Kern County | 7/21/1952,1000,12,12,12,12,12
+RSN14,Kern County | 7/21/1952,0,13,13,13,13,14
+RSN14,Kern County | 7/21/1952,500,13,13,13,13,13
+RSN14,Kern County | 7/21/1952,1000,13,13,13,13,13
+RSN14,Kern County | 7/21/1952,0,14,14,14,14,10
+RSN14,Kern County | 7/21/1952,500,14,14,14,14,0
+RSN14,Kern County | 7/21/1952,1000,14,14,14,14,13
+RSN14,Kern County | 7/21/1952,0,15,15,15,15,1
+RSN14,Kern County | 7/21/1952,500,15,15,15,15,1
+RSN14,Kern County | 7/21/1952,1000,15,15,15,15,14
+RSN13,Kern County | 7/21/1952,0,0,1,0,0,13
+RSN13,Kern County | 7/21/1952,500,0,13,0,0,0
+RSN13,Kern County | 7/21/1952,1000,0,13,0,0,13
+RSN13,Kern County | 7/21/1952,0,1,1,1,1,2
+RSN13,Kern County | 7/21/1952,500,1,1,1,1,1
+RSN13,Kern County | 7/21/1952,1000,1,2,1,2,2
+RSN13,Kern County | 7/21/1952,0,2,2,2,2,2
+RSN13,Kern County | 7/21/1952,500,2,2,2,2,2
+RSN13,Kern County | 7/21/1952,1000,2,2,2,2,2
+RSN13,Kern County | 7/21/1952,0,3,3,3,3,3
+RSN13,Kern County | 7/21/1952,500,3,3,3,3,3
+RSN13,Kern County | 7/21/1952,1000,3,3,3,3,3
+RSN13,Kern County | 7/21/1952,0,4,4,4,4,2
+RSN13,Kern County | 7/21/1952,500,4,4,4,4,1
+RSN13,Kern County | 7/21/1952,1000,4,4,4,4,2
+RSN13,Kern County | 7/21/1952,0,5,5,5,5,2
+RSN13,Kern County | 7/21/1952,500,5,5,5,5,5
+RSN13,Kern County | 7/21/1952,1000,5,5,5,5,5
+RSN13,Kern County | 7/21/1952,0,6,6,6,6,6
+RSN13,Kern County | 7/21/1952,500,6,6,6,6,6
+RSN13,Kern County | 7/21/1952,1000,6,6,6,6,6
+RSN13,Kern County | 7/21/1952,0,7,7,7,7,1
+RSN13,Kern County | 7/21/1952,500,7,7,7,7,7
+RSN13,Kern County | 7/21/1952,1000,7,2,7,7,1
+RSN13,Kern County | 7/21/1952,0,8,8,8,8,2
+RSN13,Kern County | 7/21/1952,500,8,8,8,8,8
+RSN13,Kern County | 7/21/1952,1000,8,8,8,8,8
+RSN13,Kern County | 7/21/1952,0,9,9,9,9,9
+RSN13,Kern County | 7/21/1952,500,9,9,9,9,9
+RSN13,Kern County | 7/21/1952,1000,9,9,9,9,9
+RSN13,Kern County | 7/21/1952,0,10,10,10,10,1
+RSN13,Kern County | 7/21/1952,500,10,10,10,10,14
+RSN13,Kern County | 7/21/1952,1000,10,2,10,10,10
+RSN13,Kern County | 7/21/1952,0,11,11,11,11,11
+RSN13,Kern County | 7/21/1952,500,11,11,11,11,10
+RSN13,Kern County | 7/21/1952,1000,11,11,11,11,11
+RSN13,Kern County | 7/21/1952,0,12,12,12,12,12
+RSN13,Kern County | 7/21/1952,500,12,12,12,12,12
+RSN13,Kern County | 7/21/1952,1000,12,12,12,12,12
+RSN13,Kern County | 7/21/1952,0,13,13,13,13,0
+RSN13,Kern County | 7/21/1952,500,13,13,13,13,13
+RSN13,Kern County | 7/21/1952,1000,13,13,13,13,0
+RSN13,Kern County | 7/21/1952,0,14,14,14,14,14
+RSN13,Kern County | 7/21/1952,500,14,14,14,14,14
+RSN13,Kern County | 7/21/1952,1000,14,14,14,14,14
+RSN13,Kern County | 7/21/1952,0,15,15,15,15,14
+RSN13,Kern County | 7/21/1952,500,15,15,15,15,14
+RSN13,Kern County | 7/21/1952,1000,15,15,15,15,15
+RSN12,Kern County | 7/21/1952,0,0,13,0,0,13
+RSN12,Kern County | 7/21/1952,500,0,13,0,0,13
+RSN12,Kern County | 7/21/1952,1000,0,13,0,0,13
+RSN12,Kern County | 7/21/1952,0,1,1,1,1,1
+RSN12,Kern County | 7/21/1952,500,1,1,1,1,1
+RSN12,Kern County | 7/21/1952,1000,1,1,1,1,1
+RSN12,Kern County | 7/21/1952,0,2,2,2,2,2
+RSN12,Kern County | 7/21/1952,500,2,2,2,2,2
+RSN12,Kern County | 7/21/1952,1000,2,2,2,2,2
+RSN12,Kern County | 7/21/1952,0,3,3,3,3,3
+RSN12,Kern County | 7/21/1952,500,3,3,3,3,3
+RSN12,Kern County | 7/21/1952,1000,3,3,3,3,3
+RSN12,Kern County | 7/21/1952,0,4,4,4,4,4
+RSN12,Kern County | 7/21/1952,500,4,4,4,4,1
+RSN12,Kern County | 7/21/1952,1000,4,4,4,4,1
+RSN12,Kern County | 7/21/1952,0,5,5,5,5,5
+RSN12,Kern County | 7/21/1952,500,5,5,5,5,5
+RSN12,Kern County | 7/21/1952,1000,5,5,5,5,5
+RSN12,Kern County | 7/21/1952,0,6,6,6,6,6
+RSN12,Kern County | 7/21/1952,500,6,6,6,6,6
+RSN12,Kern County | 7/21/1952,1000,6,6,6,6,6
+RSN12,Kern County | 7/21/1952,0,7,7,7,7,7
+RSN12,Kern County | 7/21/1952,500,7,7,7,7,7
+RSN12,Kern County | 7/21/1952,1000,7,7,7,7,7
+RSN12,Kern County | 7/21/1952,0,8,8,8,8,8
+RSN12,Kern County | 7/21/1952,500,8,8,8,8,7
+RSN12,Kern County | 7/21/1952,1000,8,8,8,8,8
+RSN12,Kern County | 7/21/1952,0,9,9,9,9,9
+RSN12,Kern County | 7/21/1952,500,9,9,9,9,9
+RSN12,Kern County | 7/21/1952,1000,9,9,9,9,9
+RSN12,Kern County | 7/21/1952,0,10,10,10,10,10
+RSN12,Kern County | 7/21/1952,500,10,10,10,10,13
+RSN12,Kern County | 7/21/1952,1000,10,10,10,10,10
+RSN12,Kern County | 7/21/1952,0,11,11,11,11,11
+RSN12,Kern County | 7/21/1952,500,11,11,11,11,11
+RSN12,Kern County | 7/21/1952,1000,11,11,11,11,11
+RSN12,Kern County | 7/21/1952,0,12,12,12,12,12
+RSN12,Kern County | 7/21/1952,500,12,12,12,12,12
+RSN12,Kern County | 7/21/1952,1000,12,12,12,12,12
+RSN12,Kern County | 7/21/1952,0,13,13,13,13,13
+RSN12,Kern County | 7/21/1952,500,13,13,13,13,13
+RSN12,Kern County | 7/21/1952,1000,13,13,13,13,14
+RSN12,Kern County | 7/21/1952,0,14,14,14,14,14
+RSN12,Kern County | 7/21/1952,500,14,14,14,14,14
+RSN12,Kern County | 7/21/1952,1000,14,14,14,14,14
+RSN12,Kern County | 7/21/1952,0,15,15,15,15,15
+RSN12,Kern County | 7/21/1952,500,15,15,15,15,15
+RSN12,Kern County | 7/21/1952,1000,15,15,15,15,15
