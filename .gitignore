@@ -15,9 +15,3 @@ env/
 # Archivos temporales de Windows
 Thumbs.db
 Desktop.ini
-
-# Datos sísmicos originales
-datos/
-
-# Resultados generados por los notebooks
-resultados/
